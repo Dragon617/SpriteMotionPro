@@ -1,0 +1,5 @@
+{
+  "name": "dev of SpriteMotionPro",
+  "description": "即刻将静态精灵图序列转换为动画GIF。具备人工智能驱动的网格检测和实时预览功能。",
+  "requestFramePermissions": []
+}
